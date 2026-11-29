@@ -38,22 +38,22 @@ x install herdr
 
 ## 流行度
 
-- **Star**: 53,333 · **Fork**: 4,298 · **开放 issue**: 3,047 · **贡献者**: 94
+- **Star**: 53,449 · **Fork**: 4,311 · **开放 issue**: 3,048 · **贡献者**: 94
 
 ## 累计统计
 
-- **发布数**: 98 · **已合并 PR**: 600 · **开放 PR**: 26 · **已关闭 issue**: 2509 · **开放 issue**: 538 · **提交数**: 1884
+- **发布数**: 98 · **已合并 PR**: 600 · **开放 PR**: 26 · **已关闭 issue**: 2507 · **开放 issue**: 541 · **提交数**: 1884
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 4 | 4 | 130 | 182 | 4 |
-| last60d | 2026-09-29 | 8 | 81 | 19 | 378 | 391 | 98 |
-| 90d | 2026-08-30 | 16 | 335 | 24 | 924 | 477 | 401 |
-| last180d | 2026-06-01 | 55 | 563 | 26 | 2216 | 537 | 1187 |
-| 360d | 2025-12-03 | 98 | 600 | 26 | 2509 | 538 | 1878 |
-| last720d | 2024-12-08 | 98 | 600 | 26 | 2509 | 538 | 1884 |
+| 30d | 2026-10-30 | 0 | 4 | 4 | 122 | 176 | 4 |
+| last60d | 2026-09-30 | 4 | 79 | 19 | 364 | 387 | 98 |
+| 90d | 2026-08-31 | 16 | 329 | 23 | 893 | 479 | 401 |
+| last180d | 2026-06-02 | 55 | 561 | 26 | 2205 | 540 | 1187 |
+| 360d | 2025-12-04 | 98 | 600 | 26 | 2507 | 541 | 1878 |
+| last720d | 2024-12-09 | 98 | 600 | 26 | 2507 | 541 | 1884 |
 
 ## Release 资产
 
@@ -65,6 +65,16 @@ x install herdr
 | [herdr-macos-x86_64](https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-x86_64) | 23.2 MiB | `native/darwin/x64` |
 | [herdr-windows-x86_64.zip](https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip) | 9.6 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/herdr) 上共有 **14** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.9.5` | ✅ latest |
+| Nix unstable | `0.9.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.5` | ✅ latest |
+
 ## 改进这些数据
 
 herdr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `herdr` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -74,4 +84,4 @@ herdr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:32:22Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T07:57:14Z._

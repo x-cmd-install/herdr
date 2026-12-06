@@ -14,15 +14,15 @@ x install herdr
 
 ## Code insight
 
-Total: **693,080** lines of code across **1320** files in the top 5 languages.
+Total: **693,851** lines of code across **1320** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 301,285 | 3,033 | 23,113 | 459 |
+| Rust | 302,028 | 3,036 | 23,159 | 459 |
 | Zig | 255,101 | 55,883 | 45,242 | 757 |
 | CHeader | 36,915 | 15,422 | 4,324 | 65 |
 | Cpp | 32,555 | 6,922 | 4,321 | 9 |
-| Json | 30,537 | 0 | 0 | 30 |
+| Json | 30,539 | 0 | 0 | 30 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **693,080** lines of code across **1320** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.9.5` (2026-10-14)
-- **Last commit**: 2026-11-19
+- **Latest**: `preview-2026-12-05-47171967debc` (2026-10-14)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 54,274 · **Forks**: 4,389 · **Open issues**: 3,095 · **Contributors**: 94
+- **Stars**: 54,374 · **Forks**: 4,397 · **Open issues**: 3,104 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 600 · **Open PRs**: 30 · **Closed issues**: 2575 · **Open issues**: 520 · **Commits**: 1884
+- **Releases**: 99 · **Merged PRs**: 602 · **Open PRs**: 30 · **Closed issues**: 2579 · **Open issues**: 525 · **Commits**: 1889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 4 | 7 | 111 | 168 | 4 |
-| last60d | 2026-10-06 | 4 | 51 | 23 | 354 | 344 | 68 |
-| 90d | 2026-09-06 | 15 | 283 | 26 | 869 | 455 | 344 |
-| last180d | 2026-06-08 | 45 | 557 | 30 | 2236 | 519 | 1084 |
-| 360d | 2025-12-10 | 98 | 600 | 30 | 2575 | 520 | 1878 |
-| last720d | 2024-12-15 | 98 | 600 | 30 | 2575 | 520 | 1884 |
+| 30d | 2026-11-06 | 1 | 6 | 7 | 113 | 164 | 0 |
+| last60d | 2026-10-07 | 5 | 49 | 23 | 337 | 348 | 0 |
+| 90d | 2026-09-07 | 15 | 280 | 24 | 858 | 459 | 0 |
+| last180d | 2026-06-09 | 46 | 558 | 30 | 2233 | 524 | 0 |
+| 360d | 2025-12-11 | 99 | 602 | 30 | 2579 | 525 | 0 |
+| last720d | 2024-12-16 | 99 | 602 | 30 | 2579 | 525 | 1889 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for herdr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:07:48Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:46:59Z._

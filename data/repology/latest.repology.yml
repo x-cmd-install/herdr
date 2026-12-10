@@ -1,3 +1,24 @@
+- repo: scoop
+  subrepo: main
+  binname: herdr
+  visiblename: herdr
+  version: 0.9.5
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: herdr-git
+  binname: herdr-git
+  visiblename: herdr-git
+  version: 0.9.0.r14.g120c682
+  origversion: 0.9.0.r14.g120c682-4
+  status: rolling
+  summary: Terminal workspace manager for AI coding agents
+  maintainers:
+    - jvybihal@aur
+  licenses:
+    - Apache-2.0
 - repo: alt_p11
   srcname: herdr
   binnames:
@@ -34,14 +55,14 @@
   srcname: herdr
   binname: herdr
   visiblename: herdr
-  version: 0.9.3
-  origversion: 0.9.3-1
-  status: outdated
+  version: 0.9.5
+  origversion: 0.9.5-1
+  status: newest
   summary: Terminal workspace manager for AI coding agents
   maintainers:
     - matth@aur
   licenses:
-    - AGPL-3.0-or-later
+    - Apache-2.0
 - repo: aur
   srcname: herdr-bin
   binname: herdr-bin
@@ -54,18 +75,6 @@
     - czyt@aur
   licenses:
     - AGPL-3.0-or-later
-- repo: aur
-  srcname: herdr-git
-  binname: herdr-git
-  visiblename: herdr-git
-  version: 0.9.0.r14.g120c682
-  origversion: 0.9.0.r14.g120c682-4
-  status: rolling
-  summary: Terminal workspace manager for AI coding agents
-  maintainers:
-    - jvybihal@aur
-  licenses:
-    - Apache-2.0
 - repo: chocolatey
   binname: herdr
   visiblename: Herdr
@@ -113,6 +122,19 @@
     - Apache-2
   categories:
     - sysutils
+- repo: nix_stable_26_11
+  srcname: herdr
+  visiblename: herdr
+  version: 0.9.5
+  origversion: null
+  status: newest
+  summary: Agent multiplexer that lives in your terminal
+  maintainers:
+    - agilesteel@gmail.com
+    - faukah@github
+    - gitkevin@pm.me
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: herdr
   visiblename: herdr
@@ -155,12 +177,3 @@
   summary: Supervise multiple coding agents in one terminal
   maintainers:
     - jochen.hoermann@gmail.com
-- repo: scoop
-  subrepo: main
-  binname: herdr
-  visiblename: herdr
-  version: 0.9.5
-  origversion: null
-  status: newest
-  licenses:
-    - Apache-2.0

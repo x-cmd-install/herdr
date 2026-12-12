@@ -1,24 +1,17 @@
-- repo: scoop
-  subrepo: main
-  binname: herdr
+- repo: homebrew
+  srcname: herdr
   visiblename: herdr
   version: 0.9.5
   origversion: null
   status: newest
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: herdr-git
-  binname: herdr-git
-  visiblename: herdr-git
-  version: 0.9.0.r14.g120c682
-  origversion: 0.9.0.r14.g120c682-4
+  summary: Agent multiplexer that lives in your terminal
+- repo: homebrew
+  srcname: herdr
+  visiblename: herdr
+  version: HEAD
+  origversion: null
   status: rolling
-  summary: Terminal workspace manager for AI coding agents
-  maintainers:
-    - jvybihal@aur
-  licenses:
-    - Apache-2.0
+  summary: Agent multiplexer that lives in your terminal
 - repo: alt_p11
   srcname: herdr
   binnames:
@@ -75,6 +68,18 @@
     - czyt@aur
   licenses:
     - AGPL-3.0-or-later
+- repo: aur
+  srcname: herdr-git
+  binname: herdr-git
+  visiblename: herdr-git
+  version: 0.9.0.r14.g120c682
+  origversion: 0.9.0.r14.g120c682-4
+  status: rolling
+  summary: Terminal workspace manager for AI coding agents
+  maintainers:
+    - jvybihal@aur
+  licenses:
+    - Apache-2.0
 - repo: chocolatey
   binname: herdr
   visiblename: Herdr
@@ -94,20 +99,6 @@
     - jkh@freebsd.org
   categories:
     - sysutils
-- repo: homebrew
-  srcname: herdr
-  visiblename: herdr
-  version: 0.9.5
-  origversion: null
-  status: newest
-  summary: Agent multiplexer that lives in your terminal
-- repo: homebrew
-  srcname: herdr
-  visiblename: herdr
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Agent multiplexer that lives in your terminal
 - repo: macports
   srcname: sysutils/herdr
   binname: herdr
@@ -177,3 +168,12 @@
   summary: Supervise multiple coding agents in one terminal
   maintainers:
     - jochen.hoermann@gmail.com
+- repo: scoop
+  subrepo: main
+  binname: herdr
+  visiblename: herdr
+  version: 0.9.5
+  origversion: null
+  status: newest
+  licenses:
+    - Apache-2.0

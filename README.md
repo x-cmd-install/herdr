@@ -38,22 +38,22 @@ Total: **693,851** lines of code across **1320** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 55,440 · **Forks**: 4,463 · **Open issues**: 3,145 · **Contributors**: 94
+- **Stars**: 55,555 · **Forks**: 4,465 · **Open issues**: 3,153 · **Contributors**: 94
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 602 · **Open PRs**: 36 · **Closed issues**: 2588 · **Open issues**: 557 · **Commits**: 1889
+- **Releases**: 99 · **Merged PRs**: 602 · **Open PRs**: 38 · **Closed issues**: 2593 · **Open issues**: 560 · **Commits**: 1889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 6 | 12 | 88 | 140 | 6 |
-| last60d | 2026-10-15 | 1 | 17 | 27 | 259 | 345 | 24 |
-| 90d | 2026-09-15 | 13 | 185 | 30 | 668 | 465 | 177 |
-| last180d | 2026-06-17 | 38 | 555 | 36 | 2178 | 556 | 973 |
-| 360d | 2025-12-19 | 99 | 602 | 36 | 2588 | 557 | 1883 |
-| last720d | 2024-12-24 | 99 | 602 | 36 | 2588 | 557 | 1889 |
+| 30d | 2026-11-15 | 1 | 6 | 14 | 90 | 137 | 6 |
+| last60d | 2026-10-16 | 1 | 17 | 29 | 253 | 346 | 24 |
+| 90d | 2026-09-16 | 13 | 172 | 32 | 657 | 464 | 177 |
+| last180d | 2026-06-18 | 38 | 555 | 38 | 2176 | 559 | 973 |
+| 360d | 2025-12-20 | 99 | 602 | 38 | 2593 | 560 | 1883 |
+| last720d | 2024-12-25 | 99 | 602 | 38 | 2593 | 560 | 1889 |
 
 ## Release assets
 
@@ -65,6 +65,16 @@ Total: **693,851** lines of code across **1320** files in the top 5 languages.
 | [herdr-macos-x86_64](https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-macos-x86_64) | 23.2 MiB | `native/darwin/x64` |
 | [herdr-windows-x86_64.zip](https://github.com/herdrdev/herdr/releases/download/v0.9.5/herdr-windows-x86_64.zip) | 9.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/herdr). **11** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.9.5` | ✅ latest |
+| Nix unstable | `0.9.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.5` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for herdr lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `herdr` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +84,4 @@ Install metadata for herdr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:45:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:51:42Z._

@@ -1,10 +1,35 @@
-- repo: chocolatey
-  binname: herdr
-  visiblename: Herdr
+- repo: alt_p11
+  srcname: herdr
+  binnames:
+    - herdr
+    - herdr-debuginfo
+  visiblename: herdr
   version: 0.9.5
-  origversion: null
+  origversion: 0.9.5-alt1
   status: newest
-  summary: the runtime your coding agents live on
+  summary: Terminal workspace manager for AI coding agents
+  maintainers:
+    - egori@altlinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Terminals
+- repo: altsisyphus
+  srcname: herdr
+  binnames:
+    - herdr
+    - herdr-debuginfo
+  visiblename: herdr
+  version: 0.9.5
+  origversion: 0.9.5-alt1
+  status: newest
+  summary: Terminal workspace manager for AI coding agents
+  maintainers:
+    - egori@altlinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Terminals
 - repo: aur
   srcname: herdr
   binname: herdr
@@ -41,38 +66,13 @@
     - jvybihal@aur
   licenses:
     - Apache-2.0
-- repo: alt_p11
-  srcname: herdr
-  binnames:
-    - herdr
-    - herdr-debuginfo
-  visiblename: herdr
+- repo: chocolatey
+  binname: herdr
+  visiblename: Herdr
   version: 0.9.5
-  origversion: 0.9.5-alt1
+  origversion: null
   status: newest
-  summary: Terminal workspace manager for AI coding agents
-  maintainers:
-    - egori@altlinux.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - Terminals
-- repo: altsisyphus
-  srcname: herdr
-  binnames:
-    - herdr
-    - herdr-debuginfo
-  visiblename: herdr
-  version: 0.9.5
-  origversion: 0.9.5-alt1
-  status: newest
-  summary: Terminal workspace manager for AI coding agents
-  maintainers:
-    - egori@altlinux.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - Terminals
+  summary: the runtime your coding agents live on
 - repo: freebsd
   srcname: sysutils/herdr
   binname: herdr
@@ -151,7 +151,7 @@
     - herdr-fish-completion
   visiblename: herdr
   version: 0.9.5
-  origversion: 0.9.5-1.1
+  origversion: 0.9.5-1.2
   status: newest
   summary: Terminal workspace manager for AI coding agents
   licenses:

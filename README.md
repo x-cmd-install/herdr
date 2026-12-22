@@ -38,22 +38,22 @@ Total: **693,851** lines of code across **1320** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 56,051 · **Forks**: 4,516 · **Open issues**: 3,182 · **Contributors**: 93
+- **Stars**: 56,150 · **Forks**: 4,520 · **Open issues**: 3,194 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 602 · **Open PRs**: 41 · **Closed issues**: 2601 · **Open issues**: 581 · **Commits**: 1889
+- **Releases**: 99 · **Merged PRs**: 602 · **Open PRs**: 41 · **Closed issues**: 2603 · **Open issues**: 591 · **Commits**: 1889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 2 | 17 | 73 | 126 | 5 |
-| last60d | 2026-10-22 | 1 | 14 | 27 | 218 | 327 | 11 |
-| 90d | 2026-09-22 | 10 | 130 | 35 | 571 | 456 | 129 |
-| last180d | 2026-06-24 | 37 | 553 | 41 | 2141 | 580 | 936 |
-| 360d | 2025-12-26 | 99 | 602 | 41 | 2601 | 581 | 1883 |
-| last720d | 2024-12-31 | 99 | 602 | 41 | 2601 | 581 | 1889 |
+| 30d | 2026-11-22 | 1 | 2 | 17 | 75 | 129 | 5 |
+| last60d | 2026-10-23 | 1 | 8 | 23 | 216 | 330 | 11 |
+| 90d | 2026-09-23 | 10 | 120 | 35 | 553 | 461 | 129 |
+| last180d | 2026-06-25 | 36 | 552 | 41 | 2133 | 588 | 936 |
+| 360d | 2025-12-27 | 99 | 602 | 41 | 2603 | 591 | 1883 |
+| last720d | 2025-01-01 | 99 | 602 | 41 | 2603 | 591 | 1889 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for herdr lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:57:11Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:00Z._
